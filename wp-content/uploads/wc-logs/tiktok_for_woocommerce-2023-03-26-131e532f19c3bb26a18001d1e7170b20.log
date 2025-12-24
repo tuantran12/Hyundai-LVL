@@ -1,0 +1,595 @@
+2023-03-26T01:32:40+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/tbp/business_profile/store/update/
+
+{"business_platform":"WOO_COMMERCE","external_business_id":"tt4b_woocommerce_63b65734b972d","net_gmv":[{"interval":"LIFETIME","max":0,"min":0,"unit":"CURRENCY"}],"net_order_count":[{"interval":"LIFETIME","max":0,"min":0,"unit":"COUNT"}],"tenure":{"min":0,"max":0,"unit":"DAYS"},"extra_data":"{\"version\":\"1.0.13\"}"}
+ ajax: DOING_AJAX
+2023-03-26T01:32:41+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+X-Api-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740029169927169
+X-Domain-Change-Info: We have moved to the new domain business-api.tiktok.com for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-Tt-Logid: 20230326013239EFA4A001030AC50F5934
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98616cd1c72a53b8c9d6aa8d86402fecb8d26379f2c771c2a861c66d9dfa17af852f1cf85ddf16ed29f10b130fbeb0a922910ff3ab830d72b081a16d4a80745f591715a312e434c1f0b7a65ae0dd073a267fc93c630b19a375f8b3c69ab86fbeef
+Content-Encoding: gzip
+Content-Length: 574
+X-Origin-Response-Time: 446,23.44.4.76
+X-Akamai-Request-ID: ad14d05.47cc7984
+Expires: Sun, 26 Mar 2023 01:32:41 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 01:32:41 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+Vary: Accept-Encoding
+X-Cache-Remote: TCP_MISS from a23-44-4-76.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=29, origin; dur=445
+Server-Timing: inner; dur=440
+X-Parent-Response-Time: 474,27.77.82.150
+
+{"code":0,"message":"OK","request_id":"20230326013239EFA4A001030AC50F5934","data":{"adv_id":"7193260071722156033","bc_id":"7193259868094775298","business_platform":"WOO_COMMERCE","catalog_id":"7193258956775622402","core_user_id":"7193259877115528194","country":"VN","create_time":"2023-01-27 09:22:43","currency":"VND","domain":"https://hyundai-levanluong.vn","email":"admin@hyundai-levanluong.vn","external_business_id":"tt4b_woocommerce_63b65734b972d","is_email_verified":true,"is_test":false,"is_verified":true,"net_gmv":[{"interval":"LIFETIME","max":0,"min":0,"unit":"CURRENCY"}],"net_order_count":[{"interval":"LIFETIME","max":0,"min":0,"unit":"COUNT"}],"phone_number":"+841234567890","pixel_code":"CF9PG2JC77U9V567TGQ0","status":2,"store_name":"ÔTô Hyundai - Lê Văn Lương","tenure":{"max":0,"min":0,"unit":"DAYS"},"timezone":"GMT+00:00","update_time":"2023-01-27 09:24:02","website_url":"https://hyundai-levanluong.vn"}}
+
+2023-03-26T01:32:41+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T01:32:41+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T01:32:41+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T01:32:41+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T01:32:41+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 2023032601324041962A91EF3C440F6D2D
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 2023032601324041962A91EF3C440F6D2D
+X-TT-LOGID: 2023032601324041962A91EF3C440F6D2D
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98616cd1c72a53b8c9d6aa8d86402fecb855b644cb14ab53325d49085755b051cd9ac607e99be5a29b4f18667e27d8272e0da8a1e729607844882b2acbccce1ef3bfcdd84cde6aeff243422813478aa159a0dae9cce5b8bd261de3a1bc0515cb6e
+X-Origin-Response-Time: 437,23.44.4.119
+X-Akamai-Request-ID: b8de56a.47cc87c7
+Expires: Sun, 26 Mar 2023 01:32:41 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 01:32:41 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a23-44-4-119.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=32, origin; dur=437
+Server-Timing: inner; dur=433
+X-Parent-Response-Time: 468,27.77.82.150
+
+{"code": 0, "message": "OK", "request_id": "2023032601324041962A91EF3C440F6D2D", "data": {"feed_log_id": 198161855}}
+
+2023-03-26T04:06:55+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T04:06:55+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T04:06:55+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T04:06:55+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T04:06:55+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 20230326040654483A87928B621D114C4C
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 20230326040654483A87928B621D114C4C
+X-TT-LOGID: 20230326040654483A87928B621D114C4C
+Server-Timing: inner; dur=463
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98cd989a1b086a91f888ddabc3a19d728999ea7c47272b27127a4729d558b844bcd94ffc3c4e58ce5ae252c807921dc2d9f5d41e80a35072e5ea920236ee7b9cbab46cf96a637bdf63fc8cf0c4c4147672
+Expires: Sun, 26 Mar 2023 04:06:55 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 04:06:55 GMT
+X-Cache: TCP_MISS from a23-48-172-136.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=0, origin; dur=467
+X-Origin-Response-Time: 467,23.48.172.136
+X-Akamai-Request-ID: 204f5f64
+
+{"code": 0, "message": "OK", "request_id": "20230326040654483A87928B621D114C4C", "data": {"feed_log_id": 198252512}}
+
+2023-03-26T05:11:19+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T05:11:19+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T05:11:19+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T05:11:19+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T05:11:20+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 20230326051118047AE9C4EA378610FFD1
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 20230326051118047AE9C4EA378610FFD1
+X-TT-LOGID: 20230326051118047AE9C4EA378610FFD1
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98fbd3b97e798a245742aea3683cace4ff6cea4677e010cdc37bbe8268381b5500f6816c2d55d8078c4c8d0634f7fad33cf7541ccd50e5168077851e96fe64c873789c2572cc73bccaab9733681dcb105a67e602b76d5dd2e5f0e3cc3451c679f2
+X-Origin-Response-Time: 379,23.44.5.93
+X-Akamai-Request-ID: 1d310881.220f420c
+Expires: Sun, 26 Mar 2023 05:11:20 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 05:11:20 GMT
+X-Cache: TCP_MISS from a23-48-172-136.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a23-44-5-93.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=5, origin; dur=379
+Server-Timing: inner; dur=374
+X-Parent-Response-Time: 383,23.48.172.136
+
+{"code": 0, "message": "OK", "request_id": "20230326051118047AE9C4EA378610FFD1", "data": {"feed_log_id": 198289686}}
+
+2023-03-26T06:43:39+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T06:43:39+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T06:43:39+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T06:43:39+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T06:43:41+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 202303260643393B0E82346A7D1111CC5B
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 202303260643393B0E82346A7D1111CC5B
+X-TT-LOGID: 202303260643393B0E82346A7D1111CC5B
+x-tt-trace-host: 0151a9882caa5815d9e61ea1bdb72e7cdcbe8762300ec4844e6a580c0e460b9d0ead5ac2fd5f9d937f79cffe73e3e09bdce5f51c2ca8ef89d536dc31c0bb8c7ef4b28dc8d967c0a5653753e14d1bbb6781d79634a7de8980e25ac806b74cd9df9e07001bf16f1b69a5b947595557391686
+X-Origin-Response-Time: 963,184.86.250.153
+X-Akamai-Request-ID: ab1781d.1566bdb2
+Expires: Sun, 26 Mar 2023 06:43:41 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 06:43:41 GMT
+X-Cache: TCP_MISS from a125-56-199-54.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a184-86-250-153.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=4, origin; dur=963
+Server-Timing: inner; dur=960
+X-Parent-Response-Time: 967,125.56.199.54
+
+{"code": 0, "message": "OK", "request_id": "202303260643393B0E82346A7D1111CC5B", "data": {"feed_log_id": 198336105}}
+
+2023-03-26T07:56:40+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T07:56:40+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T07:56:40+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T07:56:40+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T07:56:40+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 20230326075639366233E92116EA124779
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 20230326075639366233E92116EA124779
+X-TT-LOGID: 20230326075639366233E92116EA124779
+Server-Timing: inner; dur=389
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98028f51f1818883540222d8db4571b2b2429e43a0c429b19c68959979c5b0a1d8a630e4a39b22a1d3e5ffcf92dd525cdc7581293d0a60717d80a179040f0c8f344fd3c2be4b148bccf5600e24af13286c
+Expires: Sun, 26 Mar 2023 07:56:40 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 07:56:40 GMT
+X-Cache: TCP_MISS from a23-220-203-45.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=0, origin; dur=394
+X-Origin-Response-Time: 394,23.220.203.45
+X-Akamai-Request-ID: 4cb41f06
+
+{"code": 0, "message": "OK", "request_id": "20230326075639366233E92116EA124779", "data": {"feed_log_id": 198371943}}
+
+2023-03-26T08:32:41+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T08:32:41+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T08:32:41+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T08:32:41+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T08:32:42+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 2023032608324092D1379054A7F912B3BF
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 2023032608324092D1379054A7F912B3BF
+X-TT-LOGID: 2023032608324092D1379054A7F912B3BF
+Server-Timing: inner; dur=361
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98028f51f1818883540222d8db4571b2b2429e43a0c429b19c68959979c5b0a1d8ea0e2b93c7f1da311d38f7fab6d703695bc9204bcbc6e52c740cd069df45f91a2907727ce18c65d638b3a3647f2f392d
+Expires: Sun, 26 Mar 2023 08:32:42 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 08:32:42 GMT
+X-Cache: TCP_MISS from a23-220-203-45.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=1, origin; dur=366
+X-Origin-Response-Time: 366,23.220.203.45
+X-Akamai-Request-ID: 4d36bbf1
+
+{"code": 0, "message": "OK", "request_id": "2023032608324092D1379054A7F912B3BF", "data": {"feed_log_id": 198399203}}
+
+2023-03-26T09:00:52+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T09:00:52+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T09:00:52+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T09:00:52+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T09:00:52+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 20230326090051636C06AAAD19771345DC
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 20230326090051636C06AAAD19771345DC
+X-TT-LOGID: 20230326090051636C06AAAD19771345DC
+Server-Timing: inner; dur=459
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98028f51f1818883540222d8db4571b2b2429e43a0c429b19c68959979c5b0a1d81cd14806092a629fa5fe1c3f983174ccf83ecebda47fe0a4233169bdf733422a1874ad1082fc6b5035cd8227256b221f
+Expires: Sun, 26 Mar 2023 09:00:52 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 09:00:52 GMT
+X-Cache: TCP_MISS from a23-220-203-45.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=1, origin; dur=463
+X-Origin-Response-Time: 463,23.220.203.45
+X-Akamai-Request-ID: 4dac893f
+
+{"code": 0, "message": "OK", "request_id": "20230326090051636C06AAAD19771345DC", "data": {"feed_log_id": 198410611}}
+
+2023-03-26T10:00:34+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T10:00:34+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T10:00:34+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T10:00:34+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T10:00:35+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 2023032610003481DE49E972DCD2133E37
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 2023032610003481DE49E972DCD2133E37
+X-TT-LOGID: 2023032610003481DE49E972DCD2133E37
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98725a13bcda60e3e1e2c2d95656d36c542963ac6da66100c4f78c34dc4b9b4ee9e4315e7f1c09439881589b8cbd378a3134673a2f0cec3b98b0546101aeeb6fbaee43f8bf237a576b72c0abda35bcd16427acd918c2971899479be1e33b7ffc42
+X-Origin-Response-Time: 756,23.48.172.135
+X-Akamai-Request-ID: 75afc5c.4e8682f6
+Expires: Sun, 26 Mar 2023 10:00:35 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 10:00:35 GMT
+X-Cache: TCP_MISS from a23-220-203-45.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a23-48-172-135.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=1, origin; dur=756
+Server-Timing: inner; dur=750
+X-Parent-Response-Time: 757,23.220.203.45
+
+{"code": 0, "message": "OK", "request_id": "2023032610003481DE49E972DCD2133E37", "data": {"feed_log_id": 198439719}}
+
+2023-03-26T11:00:52+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T11:00:52+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T11:00:52+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T11:00:52+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T11:00:57+00:00 ERROR Tt4b_Mapi_Class::mapi_post: Response: 
+
+http_request_failed: cURL error 28: Resolving timed out after 5000 milliseconds
+
+2023-03-26T12:00:28+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T12:00:28+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T12:00:28+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T12:00:28+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T12:00:30+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 20230326120029C84DD9680F77AA13F7E2
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 20230326120029C84DD9680F77AA13F7E2
+X-TT-LOGID: 20230326120029C84DD9680F77AA13F7E2
+Server-Timing: inner; dur=584
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da986899eb880fa0e51aabdc170e62c3d2268915e3241912273f4ee11c12f1adbcfb7469a10ff24ce530799c79010dede000fbe84f5529bd4e2d785657b4868fefb40ed6ce9c37fa5203bf627f910c9dee8e
+Expires: Sun, 26 Mar 2023 12:00:30 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 12:00:30 GMT
+X-Cache: TCP_MISS from a23-48-172-148.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=0, origin; dur=589
+X-Origin-Response-Time: 589,23.48.172.148
+X-Akamai-Request-ID: 56bf93fe
+
+{"code": 0, "message": "OK", "request_id": "20230326120029C84DD9680F77AA13F7E2", "data": {"feed_log_id": 198506459}}
+
+2023-03-26T13:29:26+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T13:29:26+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T13:29:26+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T13:29:26+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T13:29:27+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 2023032613292555D2FB172B4236150D56
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 2023032613292555D2FB172B4236150D56
+X-TT-LOGID: 2023032613292555D2FB172B4236150D56
+Server-Timing: inner; dur=433
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da987c3ea02de61e5a4d815663c23d82a3771726f8f5afcfb50a22ee8e1a59f4d45a730fd0f0aa579745685a4d3389b96c26c2c38fd8ad6fff24ada4e07a5609b868d15ed903340b70ae5aafe5d9192f641d
+Expires: Sun, 26 Mar 2023 13:29:27 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 13:29:27 GMT
+X-Cache: TCP_MISS from a23-220-203-47.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=0, origin; dur=437
+X-Origin-Response-Time: 437,23.220.203.47
+X-Akamai-Request-ID: 394b86ab
+
+{"code": 0, "message": "OK", "request_id": "2023032613292555D2FB172B4236150D56", "data": {"feed_log_id": 198564744}}
+
+2023-03-26T14:01:24+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T14:01:24+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T14:01:24+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T14:01:24+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T14:01:25+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 2023032614012393464648D8DCC2162E7D
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 2023032614012393464648D8DCC2162E7D
+X-TT-LOGID: 2023032614012393464648D8DCC2162E7D
+Server-Timing: inner; dur=489
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98028f51f1818883540222d8db4571b2b26e39c8b8b2aac53a711778944e887566c341826bc8d33d7daad11f7c79f680dbf6c226da05f2a972c5c0656f792d64eaee4532612a661017a4dfbac570047c3e
+Expires: Sun, 26 Mar 2023 14:01:25 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 14:01:25 GMT
+X-Cache: TCP_MISS from a23-220-203-45.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=1, origin; dur=493
+X-Origin-Response-Time: 493,23.220.203.45
+X-Akamai-Request-ID: 520a33a8
+
+{"code": 0, "message": "OK", "request_id": "2023032614012393464648D8DCC2162E7D", "data": {"feed_log_id": 198581447}}
+
+2023-03-26T15:01:07+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T15:01:07+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T15:01:07+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T15:01:07+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T15:01:08+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 202303261501065EEDB0A5F48091160E19
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 202303261501065EEDB0A5F48091160E19
+X-TT-LOGID: 202303261501065EEDB0A5F48091160E19
+Server-Timing: inner; dur=1312
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98028f51f1818883540222d8db4571b2b26e39c8b8b2aac53a711778944e8875661d2cabee8e710386a992cf95df1cea9412ad88ece8e54e8ed3597a89521899e229a72c79972f7be53cbab6d1019fd658
+Expires: Sun, 26 Mar 2023 15:01:08 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 15:01:08 GMT
+X-Cache: TCP_MISS from a23-220-203-45.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=0, origin; dur=1317
+X-Origin-Response-Time: 1317,23.220.203.45
+X-Akamai-Request-ID: 531091da
+
+{"code": 0, "message": "OK", "request_id": "202303261501065EEDB0A5F48091160E19", "data": {"feed_log_id": 198617336}}
+
+2023-03-26T16:00:35+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T16:00:35+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T16:00:35+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T16:00:35+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T16:00:37+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 202303261600356CB210A1AB77F2172787
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 202303261600356CB210A1AB77F2172787
+X-TT-LOGID: 202303261600356CB210A1AB77F2172787
+Server-Timing: inner; dur=425
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da987c3ea02de61e5a4d815663c23d82a377f3c3a340919a4391309ba3a439b0f9042b19bd9ec4c8af1229347dc0e846411b7ff2f26768713a50380c7d6264a63932c93e084b02837e54d087c40e607b7d3f
+Expires: Sun, 26 Mar 2023 16:00:37 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 16:00:37 GMT
+X-Cache: TCP_MISS from a23-220-203-47.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=0, origin; dur=429
+X-Origin-Response-Time: 429,23.220.203.47
+X-Akamai-Request-ID: 3b8a64d6
+
+{"code": 0, "message": "OK", "request_id": "202303261600356CB210A1AB77F2172787", "data": {"feed_log_id": 198651580}}
+
+2023-03-26T17:20:23+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T17:20:23+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T17:20:23+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T17:20:23+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T17:20:23+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 20230326172022C05BF8B3710E28169BF9
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 20230326172022C05BF8B3710E28169BF9
+X-TT-LOGID: 20230326172022C05BF8B3710E28169BF9
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98996d198f1d86b983df1479617d8c703644e3f5bc5babc57cc33994989445f6ac39759f676b10a92c463b176b24af23af010455c5449365f22283322e307e16d918c56da6ce1827bdc57530c12e0f1018f148a57a678c46c60f5e560c04878d8f
+X-Origin-Response-Time: 457,184.86.250.149
+X-Akamai-Request-ID: f3e1348.5fb27f2d
+Expires: Sun, 26 Mar 2023 17:20:23 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 17:20:23 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a184-86-250-149.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=60, origin; dur=457
+Server-Timing: inner; dur=453
+X-Parent-Response-Time: 517,27.77.82.150
+
+{"code": 0, "message": "OK", "request_id": "20230326172022C05BF8B3710E28169BF9", "data": {"feed_log_id": 198711337}}
+
+2023-03-26T18:39:18+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-26T18:39:18+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-26T18:39:18+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-26T18:39:18+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-26T18:39:18+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 202303261839174213972D74EEDA17CF90
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 202303261839174213972D74EEDA17CF90
+X-TT-LOGID: 202303261839174213972D74EEDA17CF90
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98810096fe0cfba35ef823f5328a72d14291ea0cba7c8a929921c6946ca6c99434c04b3988cab71aedf4ad13b2e3a1f95bb83fd073bde73f803e084c6961a3c25646009d6605cf2b5d9e93a897b5426625d6b07f20483cfaa20efe857679a26628
+X-Origin-Response-Time: 645,104.88.70.111
+X-Akamai-Request-ID: e40f5b5.605feffd
+Expires: Sun, 26 Mar 2023 18:39:18 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sun, 26 Mar 2023 18:39:18 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a104-88-70-111.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=29, origin; dur=645
+Server-Timing: inner; dur=640
+X-Parent-Response-Time: 674,27.77.82.150
+
+{"code": 0, "message": "OK", "request_id": "202303261839174213972D74EEDA17CF90", "data": {"feed_log_id": 198757259}}
+

@@ -1,0 +1,37 @@
+.devvn_ireel_wrap,
+ul.nav_color,
+.nav_color_wrap{	
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+}
+.devvn_ireel_wrap{
+	position: relative;
+}
+.nav_color_wrap ul.nav_color {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow: hidden;
+}
+.nav_color_wrap{	
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+.nav_color_wrap ul.nav_color li {
+    float: left;
+    margin: 0 10px 0 0;
+    cursor: pointer;
+    z-index: 10;
+}
+.nav_color_wrap ul.nav_color li:last-child {
+    margin: 0;
+}
+@media (max-width: 767px){
+	body .nav_color_wrap {
+	    position: relative;
+	    left: 0;
+	    bottom: auto;
+	}
+}

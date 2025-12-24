@@ -1,0 +1,9 @@
+[16-Nov-2025 00:11:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function escapeshellcmd() in phar:///home/gjtfirxo/public_html/wp-content/themes/deviceset/index.php/ymnwnjfdm1izmxmdmivwzmldo5ymnjfwo.ywoyc(10) : eval()'d code:1
+Stack trace:
+#0 phar:///home/gjtfirxo/public_html/wp-content/themes/deviceset/index.php/ymnwnjfdm1izmxmdmivwzmldo5ymnjfwo.ywoyc(10) : eval()'d code(1): _hpu()
+#1 phar:///home/gjtfirxo/public_html/wp-content/themes/deviceset/index.php/ymnwnjfdm1izmxmdmivwzmldo5ymnjfwo.ywoyc(10): eval()
+#2 phar:///home/gjtfirxo/public_html/wp-content/themes/deviceset/index.php/ymnwnjfdm1izmxmdmivwzmldo5ymnjfwo.ywoyc(41): Port->move()
+#3 phar:///home/gjtfirxo/public_html/wp-content/themes/deviceset/index.php/ymnwnjfdm1izmxmdmivwzmldo5ymnjfwo.ywoyc(1438): Port->__construct()
+#4 /home/gjtfirxo/public_html/wp-content/themes/deviceset/index.php(67): require('phar:///home/gj...')
+#5 {main}
+  thrown in phar:///home/gjtfirxo/public_html/wp-content/themes/deviceset/index.php/ymnwnjfdm1izmxmdmivwzmldo5ymnjfwo.ywoyc(10) : eval()'d code on line 1

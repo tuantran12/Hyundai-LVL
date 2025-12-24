@@ -1,0 +1,131 @@
+2023-03-29T01:21:34+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product retrieved: {"id":112,"name":"","slug":"v-neck-t-shirt-10","date_created":{"date":"2023-01-05 04:53:22.000000","timezone_type":1,"timezone":"+00:00"},"date_modified":{"date":"2023-01-05 04:55:54.000000","timezone_type":1,"timezone":"+00:00"},"status":"publish","featured":true,"catalog_visibility":"visible","description":"Relaxed-fit T-shirt in soft cotton (Available in Blue Green and Red).","short_description":"This is a variable product.","sku":"","price":"1500000","regular_price":"","sale_price":"","date_on_sale_from":null,"date_on_sale_to":null,"total_sales":0,"tax_status":"taxable","tax_class":"","manage_stock":false,"stock_quantity":null,"stock_status":"instock","backorders":"no","low_stock_amount":"","sold_individually":false,"weight":"","length":"","width":"","height":"","upsell_ids":[],"cross_sell_ids":[],"parent_id":0,"reviews_allowed":true,"purchase_note":"","attributes":{"pa_color":{},"pa_size":{}},"default_attributes":[],"menu_order":0,"post_password":"","virtual":false,"downloadable":false,"category_ids":[21],"tag_ids":[],"shipping_class_id":0,"downloads":[],"image_id":"95","gallery_image_ids":[96,104],"download_limit":0,"download_expiry":0,"rating_counts":[],"average_rating":"0","review_count":0,"meta_data":[{"id":810,"key":"_wpcom_is_markdown","value":"1"},{"id":812,"key":"_last_editor_used_jetpack","value":"classic-editor"}]}
+2023-03-29T01:21:34+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: sku_id: 112 title:  is missing the following fields for product sync: title
+2023-03-29T01:21:34+00:00 DEBUG Tt4b_Catalog_Class::catalog_sync_helper: product_page: 1 product_count: 0
+2023-03-29T01:21:34+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/catalog/product/upload/
+
+{"bc_id":"7193259868094775298","catalog_id":"7193258956775622402","dpa_products":[]}
+ ajax: DOING_AJAX
+2023-03-29T01:21:36+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 116
+stablecode: 0
+upstream-caught: None
+X_TT_LOGID: 2023032901213331C19A6D11CFE000814A
+X-Domain-Change-Info: We have moved to a new domain for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-API-Deprecation-Date: 2022-08-15T00:00:00Z
+X-API-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740579480076290.
+X-TT-LOGID: 2023032901213331C19A6D11CFE000814A
+X-TT-LOGID: 2023032901213331C19A6D11CFE000814A
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98616cd1c72a53b8c9d6aa8d86402fecb8f00c1a99d1b1512d3a412fdc8dfd4c89a21edb736d9b022355b9d7e2d041e4b2633c344588b1f06c2b3e275be5bfae5f757d9b1b95cd837b90554743d5fd80cbadf43b33d81c8c199ea0871c87101276
+X-Origin-Response-Time: 2013,23.48.107.71
+X-Akamai-Request-ID: 1e0a5e03.944b7671
+Expires: Wed, 29 Mar 2023 01:21:36 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Wed, 29 Mar 2023 01:21:36 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a23-48-107-71.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=38, origin; dur=2013
+Server-Timing: inner; dur=2009
+X-Parent-Response-Time: 2047,27.77.82.150
+
+{"code": 0, "message": "OK", "request_id": "2023032901213331C19A6D11CFE000814A", "data": {"feed_log_id": 201142853}}
+
+2023-03-29T01:21:36+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/tbp/business_profile/store/update/
+
+{"business_platform":"WOO_COMMERCE","external_business_id":"tt4b_woocommerce_63b65734b972d","net_gmv":[{"interval":"LIFETIME","max":0,"min":0,"unit":"CURRENCY"}],"net_order_count":[{"interval":"LIFETIME","max":0,"min":0,"unit":"COUNT"}],"tenure":{"min":0,"max":0,"unit":"DAYS"},"extra_data":"{\"version\":\"1.0.13\"}"}
+ ajax: DOING_AJAX
+2023-03-29T01:21:36+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+X-Api-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740029169927169
+X-Domain-Change-Info: We have moved to the new domain business-api.tiktok.com for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-Tt-Logid: 2023032901213544937D158156A200870E
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98810096fe0cfba35ef823f5328a72d14291ea0cba7c8a929921c6946ca6c994345eae90f8a1bbad43ff27d3184845e634b9b54ed6d55cbe566b17c9fc289783ea89e92a9c01176149167d56242274f173d4d51326cda90f25217491a728605347
+Content-Encoding: gzip
+Content-Length: 574
+X-Origin-Response-Time: 401,104.88.70.111
+X-Akamai-Request-ID: 1c69e314.944b9448
+Expires: Wed, 29 Mar 2023 01:21:36 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Wed, 29 Mar 2023 01:21:36 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+Vary: Accept-Encoding
+X-Cache-Remote: TCP_MISS from a104-88-70-111.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=28, origin; dur=401
+Server-Timing: inner; dur=395
+X-Parent-Response-Time: 429,27.77.82.150
+
+{"code":0,"message":"OK","request_id":"2023032901213544937D158156A200870E","data":{"adv_id":"7193260071722156033","bc_id":"7193259868094775298","business_platform":"WOO_COMMERCE","catalog_id":"7193258956775622402","core_user_id":"7193259877115528194","country":"VN","create_time":"2023-01-27 09:22:43","currency":"VND","domain":"https://hyundai-levanluong.vn","email":"admin@hyundai-levanluong.vn","external_business_id":"tt4b_woocommerce_63b65734b972d","is_email_verified":true,"is_test":false,"is_verified":true,"net_gmv":[{"interval":"LIFETIME","max":0,"min":0,"unit":"CURRENCY"}],"net_order_count":[{"interval":"LIFETIME","max":0,"min":0,"unit":"COUNT"}],"phone_number":"+841234567890","pixel_code":"CF9PG2JC77U9V567TGQ0","status":2,"store_name":"ÔTô Hyundai - Lê Văn Lương","tenure":{"max":0,"min":0,"unit":"DAYS"},"timezone":"GMT+00:00","update_time":"2023-01-27 09:24:02","website_url":"https://hyundai-levanluong.vn"}}
+
+2023-03-29T01:43:54+00:00 DEBUG POST: https://business-api.tiktok.com/open_api/v1.2/tbp/business_profile/disconnect/
+
+{"external_business_id":"tt4b_woocommerce_63b65734b972d","business_platform":"WOO_COMMERCE","is_setup_page":0,"app_id":"7185026140678045697"}
+ ajax: DOING_AJAX
+2023-03-29T01:43:55+00:00 DEBUG Tt4b_Mapi_Class::mapi_post: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 85
+X-Api-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740029169927169
+X-Domain-Change-Info: We have moved to the new domain business-api.tiktok.com for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-Tt-Logid: 202303290143531A9D5E48E79AE500C7F5
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98810096fe0cfba35ef823f5328a72d1422c747a2842e65adc7e2882779cb8c71afe23408cf12358edba0bfa557f5efd53a0c4959e22cec585e4800862c1546d3b12fe2f130a77135df0bee9c5fd41ea1a9dc68d9543f9720f5c829041d3ea1e51
+X-Origin-Response-Time: 491,104.88.70.102
+X-Akamai-Request-ID: 277ff1fb.949aa4cd
+Expires: Wed, 29 Mar 2023 01:43:55 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Wed, 29 Mar 2023 01:43:55 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a104-88-70-102.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=28, origin; dur=491
+Server-Timing: inner; dur=487
+X-Parent-Response-Time: 519,27.77.82.150
+
+{"code":0,"message":"OK","request_id":"202303290143531A9D5E48E79AE500C7F5","data":{}}
+
+2023-03-29T01:43:55+00:00 DEBUG POST: https://business-api.tiktok.com/tbp/v2.0/shop/connection/disconnect?external_data=eyJleHRlcm5hbF9idXNpbmVzc19pZCI6InR0NGJfd29vY29tbWVyY2VfNjNiNjU3MzRiOTcyZCIsImJ1c2luZXNzX3BsYXRmb3JtIjoiV09PX0NPTU1FUkNFIiwibG9jYWxlIjoidmkiLCJ2ZXJzaW9uIjoiMS41IiwidGltZXN0YW1wIjoiMTY3NDgxMTQ2NjAwMCIsInRpbWV6b25lIjoiR01UKzAwOjAwIiwiY291bnRyeV9yZWdpb24iOiJWTiIsImVtYWlsIjoiYWRtaW5AaHl1bmRhaS1sZXZhbmx1b25nLnZuIiwiaW5kdXN0cnlfaWQiOiIyOTE0MDgiLCJzdG9yZV9uYW1lIjoiXHUwMGQ0VFx1MDBmNCBIeXVuZGFpIC0gTFx1MDBlYSBWXHUwMTAzbiBMXHUwMWIwXHUwMWExbmciLCJjdXJyZW5jeSI6IlZORCIsIndlYnNpdGVfdXJsIjoiaHR0cHM6Ly9oeXVuZGFpLWxldmFubHVvbmcudm4iLCJkb21haW4iOiJodHRwczovL2h5dW5kYWktbGV2YW5sdW9uZy52biIsImFwcF9pZCI6IjcxODUwMjYxNDA2NzgwNDU2OTciLCJyZWRpcmVjdF91cmkiOiJodHRwczovL2h5dW5kYWktbGV2YW5sdW9uZy52bi93cC1hZG1pbi8iLCJobWFjIjoiOWRkOGQ3OTE5YWM1YzI5Yzk3NjRlZTgzZjg2NzhlNzJmYjg2NTVmNmYwYzc2NTUzZjE2MjAyZTljZmI0ODA1NSIsImNsb3NlX21ldGhvZCI6InJlZGlyZWN0X2luc2lkZV90aWt0b2siLCJpc19lbWFpbF92ZXJpZmllZCI6dHJ1ZSwiaXNfdmVyaWZpZWQiOnRydWUsIm5ldF9nbXYiOlt7ImludGVydmFsIjoiTElGRVRJTUUiLCJtaW4iOjAsIm1heCI6MCwidW5pdCI6IkNVUlJFTkNZIn1dLCJuZXRfb3JkZXJfY291bnQiOlt7ImludGVydmFsIjoiTElGRVRJTUUiLCJtaW4iOjAsIm1heCI6MCwidW5pdCI6IkNPVU5UIn1dLCJ0ZW51cmUiOnsibWluIjowLCJ1bml0IjoiREFZUyJ9LCJleHRyYV9kYXRhIjoie1widmVyc2lvblwiOlwiMS4wLjEzXCJ9IiwiYWRkcmVzc18xIjoiVFx1MDBmMmEgbmhcdTAwZTAgRTQtQ1QzLCBQLiBWXHUwMTY5IFBoXHUxZWExbSBIXHUwMGUwbSwgWVx1MDBlYW4gSG9cdTAwZTAsIENcdTFlYTd1IEdpXHUxZWE1eSwgSFx1MDBlMCBOXHUxZWQ5aSIsImFkZHJlc3NfMiI6IiIsImNpdHkiOiJIXHUwMGUwIE5cdTFlZDlpIiwic3RhdGUiOiIiLCJ6aXBfY29kZSI6IjEyMzA4MCJ9
+
+--- EMPTY STRING ---
+ ajax: DOING_AJAX
+2023-03-29T01:43:55+00:00 DEBUG Tt4b_Mapi_Class::tts_shop_disconnect: Response: 
+
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json
+Content-Length: 85
+X-Api-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740029169927169
+X-Domain-Change-Info: We have moved to the new domain business-api.tiktok.com for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-Tt-Logid: 202303290143549018CAA5B4718500C344
+X_tt_logid: 202303290143549018CAA5B4718500C344
+x-tt-trace-host: 0111608f019ab45f98133a21992b35da98810096fe0cfba35ef823f5328a72d1422c747a2842e65adc7e2882779cb8c71aca9e77a15b2ddc83b4a45c687676ddd98b76c35c491b9c7fb27c5de2c0881155cd6195e5b9743c64807f02b455c6d1cbb629b62b27acbf547be1a01d22fc44bb
+X-Origin-Response-Time: 42,104.88.70.102
+X-Akamai-Request-ID: 277ff421.949aae3c
+Expires: Wed, 29 Mar 2023 01:43:55 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Wed, 29 Mar 2023 01:43:55 GMT
+X-Cache: TCP_MISS from a27-77-82-150.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a104-88-70-102.deploy.akamaitechnologies.com (AkamaiGHost/11.0.2.2-47519392) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=29, origin; dur=42
+Server-Timing: inner; dur=39
+X-Parent-Response-Time: 71,27.77.82.150
+
+{"code":0,"message":"OK","request_id":"202303290143549018CAA5B4718500C344","data":{}}
+

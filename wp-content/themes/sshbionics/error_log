@@ -1,0 +1,71 @@
+[18-Nov-2025 17:35:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function shell_exec() in /opt/alt/php84/var/lib/php/session/sess_cc133116fd68323d9b91cec994613e4d(1) : eval()'d code:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_cc133116fd68323d9b91cec994613e4d(1) : eval()'d code(1): Ce()
+#1 /opt/alt/php84/var/lib/php/session/sess_cc133116fd68323d9b91cec994613e4d(1): eval()
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#3 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#4 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_cc133116fd68323d9b91cec994613e4d(1) : eval()'d code on line 1
+[18-Nov-2025 17:35:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function shell_exec() in /opt/alt/php84/var/lib/php/session/sess_2a82584632df381e9f820dbc51a6f2a3:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_2a82584632df381e9f820dbc51a6f2a3(1): Ce()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_2a82584632df381e9f820dbc51a6f2a3 on line 1
+[18-Nov-2025 17:38:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_67bf3e9624492e37cd15cdd6104fde3c:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_67bf3e9624492e37cd15cdd6104fde3c(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_67bf3e9624492e37cd15cdd6104fde3c on line 1
+[18-Nov-2025 17:38:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_56c6f006bbcb6ee6837d8a923aacf0fd:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_56c6f006bbcb6ee6837d8a923aacf0fd(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_56c6f006bbcb6ee6837d8a923aacf0fd on line 1
+[18-Nov-2025 17:38:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_509984b965114abe954548ae151a0c00:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_509984b965114abe954548ae151a0c00(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_509984b965114abe954548ae151a0c00 on line 1
+[18-Nov-2025 17:39:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_91cd6cb1dafc750f3e427d2a15ddf5c7:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_91cd6cb1dafc750f3e427d2a15ddf5c7(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_91cd6cb1dafc750f3e427d2a15ddf5c7 on line 1
+[18-Nov-2025 17:39:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_b872a7d631413576987b59b1fc78fb3d:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_b872a7d631413576987b59b1fc78fb3d(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_b872a7d631413576987b59b1fc78fb3d on line 1
+[18-Nov-2025 17:39:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_b911dd57ed40b06a278ac0b670a4bfbe:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_b911dd57ed40b06a278ac0b670a4bfbe(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_b911dd57ed40b06a278ac0b670a4bfbe on line 1
+[18-Nov-2025 17:40:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_b0b187a083aa981aca8abc79fd89af3c:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_b0b187a083aa981aca8abc79fd89af3c(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_b0b187a083aa981aca8abc79fd89af3c on line 1
+[18-Nov-2025 17:40:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fclose(): Argument #1 ($stream) must be of type resource, false given in /opt/alt/php84/var/lib/php/session/sess_dee6f2681f23a4ebd0c6073f82770d30:1
+Stack trace:
+#0 /opt/alt/php84/var/lib/php/session/sess_dee6f2681f23a4ebd0c6073f82770d30(1): fclose()
+#1 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/.h(52): include('/opt/alt/php84/...')
+#2 /home/gjtfirxo/public_html/wp-content/themes/sshbionics/index.php(16): require('/home/gjtfirxo/...')
+#3 {main}
+  thrown in /opt/alt/php84/var/lib/php/session/sess_dee6f2681f23a4ebd0c6073f82770d30 on line 1

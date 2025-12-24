@@ -1,0 +1,298 @@
+[15-Nov-2025 17:00:25 UTC] PHP Warning:  Undefined variable $paged in /home/gjtfirxo/public_html/wp-admin/theme-install.php on line 310
+[15-Nov-2025 17:10:58 UTC] PHP Warning:  Undefined variable $paged in /home/gjtfirxo/public_html/wp-admin/theme-install.php on line 310
+[15-Nov-2025 19:27:47 UTC] PHP Warning:  Undefined variable $paged in /home/gjtfirxo/public_html/wp-admin/theme-install.php on line 310
+[15-Nov-2025 19:32:36 UTC] PHP Warning:  Undefined variable $paged in /home/gjtfirxo/public_html/wp-admin/theme-install.php on line 310
+[15-Nov-2025 20:37:13 UTC] PHP Warning:  Undefined variable $paged in /home/gjtfirxo/public_html/wp-admin/theme-install.php on line 310
+[16-Nov-2025 10:32:59 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[21-Nov-2025 06:44:17 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[26-Nov-2025 02:46:00 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[26-Nov-2025 03:16:07 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[26-Nov-2025 17:21:27 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[27-Nov-2025 15:29:59 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[27-Nov-2025 15:33:01 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[28-Nov-2025 15:07:00 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[29-Nov-2025 16:17:03 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6900
+[04-Dec-2025 11:27:03 UTC] PHP Warning:  Attempt to read property "taxonomy" on null in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-post-columns.php on line 174
+[08-Dec-2025 19:42:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(142): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-admin/admin-header.php(123): do_action()
+#15 /home/gjtfirxo/public_html/wp-admin/edit-form-blocks.php(376): require_once('/home/gjtfirxo/...')
+#16 /home/gjtfirxo/public_html/wp-admin/post.php(187): require('/home/gjtfirxo/...')
+#17 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[08-Dec-2025 19:42:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(142): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-admin/admin-header.php(123): do_action()
+#15 /home/gjtfirxo/public_html/wp-admin/edit-form-blocks.php(376): require_once('/home/gjtfirxo/...')
+#16 /home/gjtfirxo/public_html/wp-admin/post.php(187): require('/home/gjtfirxo/...')
+#17 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[08-Dec-2025 19:43:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(142): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-admin/admin-header.php(123): do_action()
+#15 /home/gjtfirxo/public_html/wp-admin/edit-form-blocks.php(376): require_once('/home/gjtfirxo/...')
+#16 /home/gjtfirxo/public_html/wp-admin/post.php(187): require('/home/gjtfirxo/...')
+#17 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[08-Dec-2025 19:43:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(142): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-admin/admin-header.php(123): do_action()
+#15 /home/gjtfirxo/public_html/wp-admin/edit-form-blocks.php(376): require_once('/home/gjtfirxo/...')
+#16 /home/gjtfirxo/public_html/wp-admin/post.php(187): require('/home/gjtfirxo/...')
+#17 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[09-Dec-2025 12:53:19 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6910
+[10-Dec-2025 22:56:46 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6910
+[15-Dec-2025 15:49:31 UTC] PHP Warning:  file_get_contents(/home/gjtfirxo/public_html/wp-content/plugins/wp-file-manager/file): Failed to open stream: No such file or directory in /home/gjtfirxo/public_html/wp-includes/functions.php on line 6910
+[21-Dec-2025 06:10:51 UTC] PHP Warning:  Attempt to read property "taxonomy" on null in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-post-columns.php on line 174
+[21-Dec-2025 06:16:01 UTC] PHP Warning:  Attempt to read property "taxonomy" on null in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-post-columns.php on line 174
+[21-Dec-2025 06:29:34 UTC] PHP Warning:  Attempt to read property "taxonomy" on null in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-post-columns.php on line 174
+[21-Dec-2025 07:01:47 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:47:41 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:51:59 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:53:29 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:53:47 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:53:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:53:58 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:54:10 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:54:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:54:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:55:14 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:55:43 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:57:00 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:57:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:57:50 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 05:58:26 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 06:00:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(146): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(350): do_action()
+#15 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->enqueue_scripts()
+#16 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#17 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#18 /home/gjtfirxo/public_html/wp-includes/script-loader.php(2311): do_action()
+#19 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): wp_enqueue_scripts()
+#20 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#21 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#22 /home/gjtfirxo/public_html/wp-includes/general-template.php(3197): do_action()
+#23 /home/gjtfirxo/public_html/wp-content/plugins/elementor/includes/editor-templates/editor-wrapper.php(35): wp_head()
+#24 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/loader/v2/editor-v2-loader.php(221): include('/home/gjtfirxo/...')
+#25 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(160): Elementor\Core\Editor\Loader\V2\Editor_V2_Loader->print_root_template()
+#26 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->init()
+#27 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#28 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#29 /home/gjtfirxo/public_html/wp-admin/admin.php(424): do_action()
+#30 /home/gjtfirxo/public_html/wp-admin/post.php(12): require_once('/home/gjtfirxo/...')
+#31 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[24-Dec-2025 06:00:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(146): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(350): do_action()
+#15 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->enqueue_scripts()
+#16 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#17 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#18 /home/gjtfirxo/public_html/wp-includes/script-loader.php(2311): do_action()
+#19 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): wp_enqueue_scripts()
+#20 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#21 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#22 /home/gjtfirxo/public_html/wp-includes/general-template.php(3197): do_action()
+#23 /home/gjtfirxo/public_html/wp-content/plugins/elementor/includes/editor-templates/editor-wrapper.php(35): wp_head()
+#24 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/loader/v2/editor-v2-loader.php(221): include('/home/gjtfirxo/...')
+#25 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(160): Elementor\Core\Editor\Loader\V2\Editor_V2_Loader->print_root_template()
+#26 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->init()
+#27 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#28 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#29 /home/gjtfirxo/public_html/wp-admin/admin.php(424): do_action()
+#30 /home/gjtfirxo/public_html/wp-admin/post.php(12): require_once('/home/gjtfirxo/...')
+#31 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[24-Dec-2025 06:00:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(146): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(350): do_action()
+#15 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->enqueue_scripts()
+#16 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#17 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#18 /home/gjtfirxo/public_html/wp-includes/script-loader.php(2311): do_action()
+#19 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): wp_enqueue_scripts()
+#20 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#21 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#22 /home/gjtfirxo/public_html/wp-includes/general-template.php(3197): do_action()
+#23 /home/gjtfirxo/public_html/wp-content/plugins/elementor/includes/editor-templates/editor-wrapper.php(35): wp_head()
+#24 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/loader/v2/editor-v2-loader.php(221): include('/home/gjtfirxo/...')
+#25 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(160): Elementor\Core\Editor\Loader\V2\Editor_V2_Loader->print_root_template()
+#26 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->init()
+#27 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#28 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#29 /home/gjtfirxo/public_html/wp-admin/admin.php(424): do_action()
+#30 /home/gjtfirxo/public_html/wp-admin/post.php(12): require_once('/home/gjtfirxo/...')
+#31 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[24-Dec-2025 06:01:28 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 06:02:11 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/gjtfirxo/public_html/wp-content/plugins/jet-elements/includes/template-library/class-jet-elements-templates-manager.php on line 256
+[24-Dec-2025 06:02:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(146): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(350): do_action()
+#15 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->enqueue_scripts()
+#16 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#17 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#18 /home/gjtfirxo/public_html/wp-includes/script-loader.php(2311): do_action()
+#19 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): wp_enqueue_scripts()
+#20 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#21 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#22 /home/gjtfirxo/public_html/wp-includes/general-template.php(3197): do_action()
+#23 /home/gjtfirxo/public_html/wp-content/plugins/elementor/includes/editor-templates/editor-wrapper.php(35): wp_head()
+#24 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/loader/v2/editor-v2-loader.php(221): include('/home/gjtfirxo/...')
+#25 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(160): Elementor\Core\Editor\Loader\V2\Editor_V2_Loader->print_root_template()
+#26 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->init()
+#27 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#28 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#29 /home/gjtfirxo/public_html/wp-admin/admin.php(424): do_action()
+#30 /home/gjtfirxo/public_html/wp-admin/post.php(12): require_once('/home/gjtfirxo/...')
+#31 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184
+[24-Dec-2025 06:02:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function RankMath\ContentAI\mb_strtolower() in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php:184
+Stack trace:
+#0 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php(91): RankMath\ContentAI\Assets->get_post_localized_data()
+#1 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\ContentAI\Assets->editor_scripts()
+#2 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#4 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#5 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/metabox/class-metabox.php(146): RankMath\Admin\Metabox\Metabox->do_action()
+#6 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Metabox\Metabox->enqueue()
+#7 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/gjtfirxo/public_html/wp-includes/plugin.php(570): WP_Hook->do_action()
+#9 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/traits/class-hooker.php(90): do_action_ref_array()
+#10 /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/admin/class-assets.php(186): RankMath\Admin\Assets->do_action()
+#11 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): RankMath\Admin\Assets->enqueue()
+#12 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#13 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#14 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(350): do_action()
+#15 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->enqueue_scripts()
+#16 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#17 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#18 /home/gjtfirxo/public_html/wp-includes/script-loader.php(2311): do_action()
+#19 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): wp_enqueue_scripts()
+#20 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#21 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#22 /home/gjtfirxo/public_html/wp-includes/general-template.php(3197): do_action()
+#23 /home/gjtfirxo/public_html/wp-content/plugins/elementor/includes/editor-templates/editor-wrapper.php(35): wp_head()
+#24 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/loader/v2/editor-v2-loader.php(221): include('/home/gjtfirxo/...')
+#25 /home/gjtfirxo/public_html/wp-content/plugins/elementor/core/editor/editor.php(160): Elementor\Core\Editor\Loader\V2\Editor_V2_Loader->print_root_template()
+#26 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(341): Elementor\Core\Editor\Editor->init()
+#27 /home/gjtfirxo/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#28 /home/gjtfirxo/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#29 /home/gjtfirxo/public_html/wp-admin/admin.php(424): do_action()
+#30 /home/gjtfirxo/public_html/wp-admin/post.php(12): require_once('/home/gjtfirxo/...')
+#31 {main}
+  thrown in /home/gjtfirxo/public_html/wp-content/plugins/seo-by-rank-math/includes/modules/content-ai/class-assets.php on line 184

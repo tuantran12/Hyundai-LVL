@@ -1,0 +1,19 @@
+
+# BEGIN SMUSH-WEBP
+# Các nội dung nằm giữa "BEGIN SMUSH-WEBP" và "END SMUSH-WEBP" được tạo ra tự động, và chỉ nên được thay đổi thông qua các filter của WordPress. Mọi thay đổi tới thành phần này có thể sẽ bị mất và ghi đè.
+<IfModule mod_rewrite.c>
+ RewriteEngine On
+ RewriteCond %{DOCUMENT_ROOT}/wp-content/smush-webp/disable_smush_webp !-f
+ RewriteCond %{HTTP_ACCEPT} image/webp
+ RewriteCond %{DOCUMENT_ROOT}/wp-content/smush-webp/$1.$2.webp -f
+ RewriteRule ^/?(.+)\.(jpe?g|png)$ /wp-content/smush-webp/$1.$2.webp [NC,T=image/webp]
+</IfModule>
+
+<IfModule mod_headers.c>
+ Header append Vary Accept env=WEBP_image
+</IfModule>
+
+<IfModule mod_mime.c>
+ AddType image/webp .webp
+</IfModule>
+# END SMUSH-WEBP
